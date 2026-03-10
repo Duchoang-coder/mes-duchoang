@@ -1,0 +1,13 @@
+include README.md
+include QUICKSTART.md
+include INSTALL.md
+include SUMMARY.md
+include PROJECT_OVERVIEW.md
+include QUICKREF.md
+include COMPLETION.md
+include requirements.txt
+include .gitignore
+
+recursive-include mes *.py
+recursive-exclude * __pycache__
+recursive-exclude * *.pyc

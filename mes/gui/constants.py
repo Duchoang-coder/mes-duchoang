@@ -1,0 +1,28 @@
+"""Colors and constants for GUI"""
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+DARK_GRAY = (40, 40, 40)
+LIGHT_GRAY = (200, 200, 200)
+MEDIUM_GRAY = (100, 100, 100)
+BLUE = (66, 135, 245)
+LIGHT_BLUE = (100, 150, 255)
+GREEN = (76, 175, 80)
+RED = (244, 67, 54)
+YELLOW = (255, 193, 7)
+
+# Screen sizes
+SCREEN_WIDTH = 1000
+SCREEN_HEIGHT = 700
+
+# Font sizes
+FONT_LARGE = 24
+FONT_MEDIUM = 18
+FONT_SMALL = 14
+FONT_TINY = 12
+
+# UI spacing
+PADDING = 15
+BUTTON_HEIGHT = 40
+INPUT_HEIGHT = 40
